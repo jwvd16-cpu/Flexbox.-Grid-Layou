@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Boards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    height: 100vh;
+    background: #0b9b9b;
+    overflow-x: auto;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    background: #008b8b;
+    padding: 20px;
+    z-index: 1000;
+}
+
+header h1{
+    color: white;
+    font-size: 24px;
+}
+
+.boards{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    min-width: max-content;
+}
+
+.board{
+    width: 350px;
+    height: calc(100vh - 100px);
+    background: #dcdcdc;
+    border-radius: 10px;
+    padding: 15px;
+    overflow-y: auto;
+    flex-shrink: 0;
+}
+
+.board h2{
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.task{
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.task p{
+    color: #444;
+    line-height: 1.4;
+}
+    </style>
+
+<header>
+    <h1>MY BOARDS</h1>
+</header>
+
+<div class="boards">
+
+    <div class="board">
+        <h2>To Do</h2>
+
+        <div class="task">
+            <p>Create website design</p>
+        </div>
+
+        <div class="task">
+            <p>Finish homework</p>
+        </div>
+
+        <div class="task">
+            <p>Buy groceries</p>
+        </div>
+
+        <div class="task">
+            <p>Learn HTML and CSS</p>
+        </div>
+
+        <div class="task">
+            <p>Go to the gym</p>
+        </div>
+    </div>
+
+    <div class="board">
+        <h2>In Process</h2>
+
+        <div class="task">
+            <p>Develop portfolio</p>
+        </div>
+
+        <div class="task">
+            <p>Read programming book</p>
+        </div>
+
+        <div class="task">
+            <p>Create JavaScript project</p>
+        </div>
+
+        <div class="task">
+            <p>Practice coding</p>
+        </div>
+
+        <div class="task">
+            <p>Watch tutorials</p>
+        </div>
+
+        <div class="task">
+            <p>Fix bugs</p>
+        </div>
+    </div>
+
+    <div class="board">
+        <h2>Done</h2>
+
+        <div class="task">
+            <p>Install VS Code</p>
+        </div>
+
+        <div class="task">
+            <p>Create GitHub account</p>
+        </div>
+
+        <div class="task">
+            <p>Complete first project</p>
+        </div>
+    </div>
+
+    <div class="board">
+        <h2>Fix</h2>
+
+        <div class="task">
+            <p>Fix responsive design</p>
+        </div>
+
+        <div class="task">
+            <p>Fix menu bugs</p>
+        </div>
+
+        <div class="task">
+            <p>Optimize website</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
